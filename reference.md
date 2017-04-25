@@ -1,0 +1,1 @@
+https://github.com/alexforencich/verilog-i2c/blob/master/rtl/i2c_master.v
